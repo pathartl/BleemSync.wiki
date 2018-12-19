@@ -8,7 +8,7 @@ To disable the current limiting on port 1, short these two points:
 ![](https://images-ext-2.discordapp.net/external/HfCx0kIFEmdXR_sTTFTQRSkc4aKOMd5pqX1bCLqQAFk/%3Fwidth%3D812%26height%3D498/https/media.discordapp.net/attachments/522907882379804712/524972132044898305/unknown.png)
 
 To disable the current limiting on port 2, short these two points:
-![](https://images-ext-2.discordapp.net/external/HfCx0kIFEmdXR_sTTFTQRSkc4aKOMd5pqX1bCLqQAFk/%3Fwidth%3D812%26height%3D498/https/media.discordapp.net/attachments/522907882379804712/524972132044898305/unknown.png)
+![](https://images-ext-1.discordapp.net/external/C9Cd2ZMn83TR_9dcuSX5PxNsWc4k8Niy-TRi9YCPPvc/https/media.discordapp.net/attachments/522907882379804712/524972317311238145/unknown.png)
 
 To prove that this works, disable the current limiting on port 1. Then turn on the machine and plug a phone or other device that charges via USB into port 2. You should notice that the device will not charge. Now, plug it into port 1 and you should see the device charging.
 
